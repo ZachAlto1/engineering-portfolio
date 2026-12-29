@@ -1,0 +1,250 @@
+<?xml version='1.0' encoding='utf-8'?>
+<openrocket version="1.10" creator="OpenRocket 24.12">
+<rocket>
+<name>Supersonic G80 v1.3 DRAFT</name>
+<id>8a8d07dc-f4fc-4a79-95bd-13599b5f2e92</id>
+<axialoffset method="absolute">0.0</axialoffset>
+<position type="absolute">0.0</position>
+<designtype>original</designtype>
+<motorconfiguration configid="298abba5-d2f2-47e3-9647-6acfaf1aeb4a" default="true">
+<stage number="0" active="true"/>
+</motorconfiguration>
+<referencetype>maximum</referencetype>
+<subcomponents>
+<stage>
+<name>Sustainer</name>
+<id>d43dcc2c-8108-414f-a949-69f20cb1a25b</id>
+<subcomponents>
+<nosecone>
+<name>Nose cone (PLA shell + glass skin)</name>
+<id>1ea52987-23df-4f61-be6c-4a3dca683d55</id>
+<finish>smooth</finish>
+<material type="bulk" density="1240.0" group="Other">PLA (1.24 g/cc)</material>
+<length>0.19</length>
+<thickness>8.0E-4</thickness>
+<shape>haack</shape>
+<shapeclipped>false</shapeclipped>
+<shapeparameter>0.0</shapeparameter>
+<aftradius>0.015938499999999998</aftradius>
+<aftshoulderradius>0.0144415</aftshoulderradius>
+<aftshoulderlength>0.04</aftshoulderlength>
+<aftshoulderthickness>8.0E-4</aftshoulderthickness>
+<aftshouldercapped>false</aftshouldercapped>
+<isflipped>false</isflipped>
+<subcomponents>
+<masscomponent>
+<name>Nose glass skin (2 plies 3 oz + epoxy)</name>
+<id>899233f6-eebb-4301-a680-f174b8f9ca1e</id>
+<axialoffset method="top">0.009500000000000001</axialoffset>
+<position type="top">0.009500000000000001</position>
+<packedlength>0.171</packedlength>
+<packedradius>0.012</packedradius>
+<radialposition>0.0</radialposition>
+<radialdirection>0.0</radialdirection>
+<mass>0.005044</mass>
+<masscomponenttype>masscomponent</masscomponenttype>
+</masscomponent>
+<masscomponent>
+<name>Avionics sled + electronics (RP2040 CAN Feather, v1.3)</name>
+<id>58e3ec4d-2043-43ad-83cc-0f794fdb8cbf</id>
+<axialoffset method="bottom">0.0475</axialoffset>
+<position type="bottom">0.0475</position>
+<packedlength>0.131</packedlength>
+<packedradius>0.0125</packedradius>
+<radialposition>0.0</radialposition>
+<radialdirection>0.0</radialdirection>
+<mass>0.02235</mass>
+<masscomponenttype>flightcomputer</masscomponenttype>
+</masscomponent>
+<masscomponent>
+<name>Removable shoulder cap + retention (2x M3)</name>
+<id>9606a94b-3bba-4d7f-859d-1ae9a83851fa</id>
+<axialoffset method="bottom">0.0388</axialoffset>
+<position type="bottom">0.0388</position>
+<packedlength>0.007</packedlength>
+<packedradius>0.0137</packedradius>
+<radialposition>0.0</radialposition>
+<radialdirection>0.0</radialdirection>
+<mass>0.00520</mass>
+<masscomponenttype>masscomponent</masscomponenttype>
+</masscomponent>
+</subcomponents>
+</nosecone>
+<bodytube>
+<name>Body tube (Wildman G12-1.1)</name>
+<id>0b284258-e7c9-4632-93d8-858f32b665aa</id>
+<finish>smooth</finish>
+<material type="bulk" density="1850.0" group="Other">G12 fiberglass (1.85 g/cc)</material>
+<length>0.3</length>
+<thickness>0.001396999999999999</thickness>
+<radius>0.015938499999999998</radius>
+<motormount>
+<ignitionevent>automatic</ignitionevent>
+<ignitiondelay>0.0</ignitiondelay>
+<overhang>-0.0055</overhang>
+<motor configid="298abba5-d2f2-47e3-9647-6acfaf1aeb4a">
+<type>single</type>
+<manufacturer>AeroTech</manufacturer>
+<digest>bc77ef06b0e4f9471985fe24e1d7fbd6</digest>
+<designation>G80T</designation>
+<diameter>0.029</diameter>
+<length>0.124</length>
+<delay>14.0</delay>
+</motor>
+<ignitionconfiguration configid="298abba5-d2f2-47e3-9647-6acfaf1aeb4a">
+<ignitionevent>automatic</ignitionevent>
+<ignitiondelay>0.0</ignitiondelay>
+</ignitionconfiguration>
+</motormount>
+<subcomponents>
+<shockcord>
+<name>Kevlar shock cord, doubled, 3.2 m, with rubber-band shock absorber</name>
+<id>1d19f97b-2654-48ea-80ec-6d7856840d38</id>
+<axialoffset method="top">0.0420</axialoffset>
+<position type="top">0.0420</position>
+<overridemass>0.006500</overridemass>
+<overridesubcomponentsmass>false</overridesubcomponentsmass>
+<packedlength>0.0220</packedlength>
+<packedradius>0.0125</packedradius>
+<radialposition>0.0</radialposition>
+<radialdirection>0.0</radialdirection>
+<cordlength>1.2</cordlength>
+<material type="line" density="0.0018" group="ThreadsLines">Elastic cord (round 2 mm, 1/16 in)</material>
+</shockcord>
+<parachute>
+<name>Parachute</name>
+<id>5c9388f6-89c5-403c-a8d0-0cc4a8dd7664</id>
+<axialoffset method="top">0.0660</axialoffset>
+<position type="top">0.0660</position>
+<overridemass>0.0061</overridemass>
+<overridesubcomponentsmass>false</overridesubcomponentsmass>
+<packedlength>0.0560</packedlength>
+<packedradius>0.0125</packedradius>
+<radialposition>0.0</radialposition>
+<radialdirection>0.0</radialdirection>
+<cd>0.8</cd>
+<material type="surface" density="0.067" group="Fabrics">Ripstop nylon</material>
+<deployevent>ejection</deployevent>
+<deployaltitude>200.0</deployaltitude>
+<deploydelay>0.0</deploydelay>
+<diameter>0.381</diameter>
+<linecount>6</linecount>
+<linelength>0.3</linelength>
+<linematerial type="line" density="0.0018" group="ThreadsLines">Elastic cord (round 2 mm, 1/16 in)</linematerial>
+</parachute>
+<masscomponent>
+<name>Flame-resistant wadding</name>
+<id>9942c40c-b35e-4381-b50f-c33ee412c4e1</id>
+<axialoffset method="top">0.1260</axialoffset>
+<position type="top">0.1260</position>
+<packedlength>0.0360</packedlength>
+<packedradius>0.012</packedradius>
+<radialposition>0.0</radialposition>
+<radialdirection>0.0</radialdirection>
+<mass>0.002000</mass>
+<masscomponenttype>recoveryhardware</masscomponenttype>
+</masscomponent>
+<centeringring>
+<name>Thrust ring (G10 washer)</name>
+<id>38fe0fc0-8468-4221-b075-987ca17897a5</id>
+<instancecount>1</instancecount>
+<instanceseparation>0.0</instanceseparation>
+<axialoffset method="bottom">-0.1295</axialoffset>
+<position type="bottom">-0.1295</position>
+<material type="bulk" density="1990.0" group="Other">G10 1/8 in USA Sealing (1.99 g/cc)</material>
+<length>0.003175</length>
+<radialposition>0.0</radialposition>
+<radialdirection>0.0</radialdirection>
+<outerradius>0.014541499999999999</outerradius>
+<innerradius>0.01</innerradius>
+</centeringring>
+<masscomponent>
+<name>Paint, retention tape, epoxy misc</name>
+<id>da45f2f5-fd36-4367-94d9-98d70640c257</id>
+<axialoffset method="top">0.0</axialoffset>
+<position type="top">0.0</position>
+<packedlength>0.3</packedlength>
+<packedradius>0.015938499999999998</packedradius>
+<radialposition>0.0</radialposition>
+<radialdirection>0.0</radialdirection>
+<mass>0.004150</mass>
+<masscomponenttype>masscomponent</masscomponenttype>
+</masscomponent>
+<trapezoidfinset>
+<name>Fins (G10)</name>
+<id>e802275b-096f-46ab-a1b8-5ae4a9c5c933</id>
+<instancecount>3</instancecount>
+<fincount>3</fincount>
+<radiusoffset method="surface">0.0</radiusoffset>
+<angleoffset method="relative">0.0</angleoffset>
+<rotation>0.0</rotation>
+<axialoffset method="bottom">0.0</axialoffset>
+<position type="bottom">0.0</position>
+<finish>smooth</finish>
+<material type="bulk" density="1990.0" group="Other">G10 1/8 in USA Sealing (1.99 g/cc)</material>
+<thickness>0.003175</thickness>
+<crosssection>airfoil</crosssection>
+<cant>0.0</cant>
+<filletradius>0.005</filletradius>
+<filletmaterial type="bulk" density="1200.0" group="Other">Epoxy+filler (1.2 g/cc)</filletmaterial>
+<rootchord>0.06</rootchord>
+<tipchord>0.025</tipchord>
+<sweeplength>0.075</sweeplength>
+<height>0.045</height>
+</trapezoidfinset>
+<masscomponent>
+<name>Tip-to-tip glass layup</name>
+<id>4ba98743-f53b-44f4-a0d7-107239f34703</id>
+<axialoffset method="bottom">0.0</axialoffset>
+<position type="bottom">0.0</position>
+<packedlength>0.06</packedlength>
+<packedradius>0.015938499999999998</packedradius>
+<radialposition>0.0</radialposition>
+<radialdirection>0.0</radialdirection>
+<mass>0.001310</mass>
+<masscomponenttype>masscomponent</masscomponenttype>
+</masscomponent>
+</subcomponents>
+</bodytube>
+</subcomponents>
+</stage>
+</subcomponents>
+</rocket>
+<simulations>
+<simulation status="notsimulated">
+<name>Nominal: ISA sea level, 15 C, no wind, 8 ft rail</name>
+<simulator>RK4Simulator</simulator>
+<calculator>BarrowmanCalculator</calculator>
+<conditions>
+<configid>298abba5-d2f2-47e3-9647-6acfaf1aeb4a</configid>
+<launchrodlength>2.44</launchrodlength>
+<launchintowind>true</launchintowind>
+<launchrodangle>0.0</launchrodangle>
+<launchroddirection>90.0</launchroddirection>
+<windaverage>0.0</windaverage>
+<windturbulence>0.0</windturbulence>
+<winddirection>1.5707963267948966</winddirection>
+<wind model="average">
+<speed>0.0</speed>
+<direction>1.5707963267948966</direction>
+<standarddeviation>0.0</standarddeviation>
+</wind>
+<wind model="multilevel" altituderef="msl">
+<windlevel altitude="0.0" speed="2.0" direction="1.5707963267948966" standarddeviation="0.2"/>
+</wind>
+<windmodeltype>Average</windmodeltype>
+<launchaltitude>0.0</launchaltitude>
+<launchlatitude>28.61</launchlatitude>
+<launchlongitude>-80.6</launchlongitude>
+<geodeticmethod>spherical</geodeticmethod>
+<atmosphere model="isa"/>
+<timestep>0.005</timestep>
+<maxtime>1200.0</maxtime>
+</conditions>
+</simulation>
+</simulations>
+<photostudio>
+</photostudio>
+<docprefs>
+</docprefs>
+</openrocket>
