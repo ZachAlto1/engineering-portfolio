@@ -3,6 +3,7 @@
 A 305 g, 530 mm minimum-diameter rocket designed to pass **Mach 1 and one mile** on a single commercial AeroTech G80 motor, carrying a custom flight logger to measure how well the predictions hold up.
 
 **Team:** Zachary Alto, Kevin Jiang, Reed Totherow
+
 **Status (December 2026):** design v1.6 frozen and signed off. Manufacturing and ground testing come next. **It has not flown yet, and the firmware compiles but has not been run on the board. Every performance number below is a prediction.**
 
 ![Vehicle layout](images/vehicle_layout.png)
